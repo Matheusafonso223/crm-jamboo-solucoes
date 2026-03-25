@@ -1,8 +1,5 @@
 const express = require("express");
 const cors = require("cors");
-require("dotenv").config();
-require("./config/db");
-
 const clientesRoutes = require("./routes/clientesRoutes");
 
 const app = express();
@@ -21,6 +18,3 @@ const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => {
   console.log(`Servidor rodando na porta ${PORT}`);
 });
-
-const cors = require("cors");
-app.use(cors());
